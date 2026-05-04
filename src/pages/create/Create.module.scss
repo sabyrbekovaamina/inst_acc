@@ -1,0 +1,25 @@
+.create {
+  margin-top: 80px;
+  display: flex;
+  flex-direction: column;
+  input {
+    width: 350px;
+    height: 50px;
+    margin-bottom: 20px;
+    background-color: rgb(235, 246, 245);
+    border: none;
+    padding-left: 20px;
+    font-size: 16px;
+    border-radius: 8px;
+  }
+  button {
+    background-color: rgb(64, 29, 238);
+    width: 280px;
+    height: 50px;
+    border: none;
+    border-radius: 8px;
+    font-size: 20px;
+    color: aliceblue;
+    cursor: pointer;
+  }
+}

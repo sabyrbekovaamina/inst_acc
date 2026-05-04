@@ -1,0 +1,25 @@
+.public {
+  .post {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    .desc {
+      margin-top: 100px;
+      img {
+        width: 250px;
+        border-radius: 10px;
+        padding-bottom: 10px;
+        // height: 200px;
+      }
+      h5 {
+        color: azure;
+        font-size: 20px;
+        font-weight: 300;
+        padding-bottom: 10px;
+      }
+      button {
+        background-color: aliceblue;
+      }
+    }
+  }
+}
